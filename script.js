@@ -75,6 +75,7 @@
 
   // monthly theme (add each new month here)
   var THEMES={
+    '2026-12':{t:'Divine Completion',p:'“For I know the plans I have for you, declares the LORD, plans for welfare and not for evil, to give you a future and a hope.” Jeremiah 29:11',f:'God will finish what He began in us this year. As we seek Him with all our hearts, He will restore, bring forth the new thing He promised, and complete His plans for us.',r:'Jeremiah 29:11–14 · Isaiah 43:18–19'},
     '2026-11':{t:'Satisfaction',p:'“Blessed are you who are hungry now, for you shall be satisfied.” Luke 6:21',f:'The year will not end without God fulfilling His promises to us and our families. The God of the eleventh hour will do what our circumstances said could no longer happen.',r:'Isaiah 62:6–9 · Luke 6:21'},
     '2026-10':{t:'Stability',p:'“He will be the stability of your times, abundance of salvation, wisdom, and knowledge.”',f:'God is our constant source of stability, wisdom, strength, peace and security, even in changing times.',r:'Isaiah 33:5–6'}
   };
