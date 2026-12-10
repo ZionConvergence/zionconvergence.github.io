@@ -43,12 +43,12 @@
       for(var d=1;d<=last;d++){
         var dow=new Date(Date.UTC(yy,mm,d)).getUTCDay();
         if(dow===5){fri++;
-          if(fri===2||fri===4) out.push({t:'Zion Convergence Prayer Meeting',s:wat(yy,mm,d,19,0),e:wat(yy,mm,d,20,30),u:'https://bit.ly/ZC-Fridays',dsc:"Prophetic prayer and intercession in God's presence"});
-          if(fri===1||fri===3) out.push({t:'Faith and Bible Discussions',s:wat(yy,mm,d,20,0),e:wat(yy,mm,d,21,0),u:'https://bit.ly/ZC-Fridays',dsc:'Open conversations on Scripture and the Christian life'});
+          if(fri===2||fri===4) out.push({t:'Zion Convergence Prayer Meeting',s:wat(yy,mm,d,19,0),e:wat(yy,mm,d,20,30),u:'https://meet.google.com/htm-igbx-ngv',dsc:"Prophetic prayer and intercession in God's presence"});
+          if(fri===1||fri===3) out.push({t:'Faith and Bible Discussions',s:wat(yy,mm,d,20,0),e:wat(yy,mm,d,21,0),u:'https://meet.google.com/htm-igbx-ngv',dsc:'Open conversations on Scripture and the Christian life'});
         }
-        if(yy===2026&&mm===11&&d===20) out.push({t:'The Tent of Righteousness (Yaba, Lagos)',s:wat(yy,mm,d,15,0),e:wat(yy,mm,d,18,0),u:'https://bit.ly/tentofrighteousness',dsc:'An afternoon of worship, testimonies and rejoicing. Register: https://bit.ly/tentofrighteousness',loc:'369 Borno Way, Alagomeji, Yaba, Lagos'});
-        if(dow===6){var sd=wat(yy,mm,d,15,0); if(sd>=wat(2026,10,7,0,0)&&sd<=wat(2026,11,12,23,0)) out.push({t:'School of Intimacy',s:sd,e:wat(yy,mm,d,17,0),u:'https://bit.ly/ZC-SOI',dsc:"Growing in God's Presence and Recognising His Voice"});}
-        if(d===last) out.push({t:'ZC Crossover Prayers',s:wat(yy,mm,d,23,45),e:wat(yy,mm,d+1,0,15),u:'https://bit.ly/ZC-Crossover',dsc:'Praying out of the old month and into the new'});
+        if(yy===2026&&mm===11&&d===20) out.push({t:'The Tent of Righteousness (Yaba, Lagos)',s:wat(yy,mm,d,15,0),e:wat(yy,mm,d,18,0),u:'https://docs.google.com/forms/d/e/1FAIpQLSc99ZOrKsuzfYQ-UjupM0p-zciR6LMTo61ZMp5QalkLoUyLRw/viewform',dsc:'An afternoon of worship, testimonies and rejoicing. Register: bit.ly/tentofrighteousness',loc:'369 Borno Way, Alagomeji, Yaba, Lagos'});
+        if(dow===6){var sd=wat(yy,mm,d,15,0); if(sd>=wat(2026,10,7,0,0)&&sd<=wat(2026,11,12,23,0)) out.push({t:'School of Intimacy',s:sd,e:wat(yy,mm,d,17,0),u:'https://meet.google.com/ssu-vbqi-ndb',dsc:"Growing in God's Presence and Recognising His Voice"});}
+        if(d===last) out.push({t:'ZC Crossover Prayers',s:wat(yy,mm,d,23,45),e:wat(yy,mm,d+1,0,15),u:'https://meet.google.com/sad-cudw-cib',dsc:'Praying out of the old month and into the new'});
       }
     }
     return out.sort(function(a,b){return a.s-b.s});
