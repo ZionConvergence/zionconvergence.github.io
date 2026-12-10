@@ -46,6 +46,7 @@
           if(fri===2||fri===4) out.push({t:'Zion Convergence Prayer Meeting',s:wat(yy,mm,d,19,0),e:wat(yy,mm,d,20,30),u:'https://bit.ly/ZC-Fridays',dsc:"Prophetic prayer and intercession in God's presence"});
           if(fri===1||fri===3) out.push({t:'Faith and Bible Discussions',s:wat(yy,mm,d,20,0),e:wat(yy,mm,d,21,0),u:'https://bit.ly/ZC-Fridays',dsc:'Open conversations on Scripture and the Christian life'});
         }
+        if(yy===2026&&mm===11&&d===20) out.push({t:'The Tent of Righteousness (Yaba, Lagos)',s:wat(yy,mm,d,15,0),e:wat(yy,mm,d,18,0),u:'https://bit.ly/tentofrighteousness',dsc:'An afternoon of worship, testimonies and rejoicing. Register: https://bit.ly/tentofrighteousness',loc:'369 Borno Way, Alagomeji, Yaba, Lagos'});
         if(dow===6){var sd=wat(yy,mm,d,15,0); if(sd>=wat(2026,10,7,0,0)&&sd<=wat(2026,11,12,23,0)) out.push({t:'School of Intimacy',s:sd,e:wat(yy,mm,d,17,0),u:'https://bit.ly/ZC-SOI',dsc:"Growing in God's Presence and Recognising His Voice"});}
         if(d===last) out.push({t:'ZC Crossover Prayers',s:wat(yy,mm,d,23,45),e:wat(yy,mm,d+1,0,15),u:'https://bit.ly/ZC-Crossover',dsc:'Praying out of the old month and into the new'});
       }
@@ -61,11 +62,11 @@
     if(ev){
       nx.querySelector('h3').textContent=ev.t;
       nx.querySelector('time').textContent=fmt(ev.s); nx.querySelector('time').setAttribute('datetime',ev.s.toISOString());
-      nx.querySelector('.meet').href=ev.u;
-      var g='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Zion Convergence: '+ev.t)+'&dates='+z(ev.s)+'/'+z(ev.e)+'&details='+encodeURIComponent(ev.dsc+'\nJoin on Google Meet: '+ev.u)+'&location='+encodeURIComponent(ev.u);
+      nx.querySelector('.meet').href=ev.u; if(ev.loc){var mt=nx.querySelector('.meet'); mt.lastChild.textContent='Register'; var sv=mt.querySelector('svg'); if(sv) sv.remove();}
+      var g='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Zion Convergence: '+ev.t)+'&dates='+z(ev.s)+'/'+z(ev.e)+'&details='+encodeURIComponent(ev.loc?ev.dsc:ev.dsc+'\nJoin on Google Meet: '+ev.u)+'&location='+encodeURIComponent(ev.loc||ev.u);
       nx.querySelector('.gcal').href=g;
       nx.querySelector('.ics').addEventListener('click',function(){
-        var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Zion Convergence//EN','BEGIN:VEVENT','UID:'+z(ev.s)+'@zionconvergence','DTSTAMP:'+z(new Date()),'DTSTART:'+z(ev.s),'DTEND:'+z(ev.e),'SUMMARY:Zion Convergence: '+ev.t,'DESCRIPTION:'+ev.dsc+' — Join on Google Meet: '+ev.u,'LOCATION:'+ev.u,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+        var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Zion Convergence//EN','BEGIN:VEVENT','UID:'+z(ev.s)+'@zionconvergence','DTSTAMP:'+z(new Date()),'DTSTART:'+z(ev.s),'DTEND:'+z(ev.e),'SUMMARY:Zion Convergence: '+ev.t,'DESCRIPTION:'+(ev.loc?ev.dsc:ev.dsc+' — Join on Google Meet: '+ev.u),'LOCATION:'+(ev.loc||ev.u).replace(/,/g,'\\,'),'END:VEVENT','END:VCALENDAR'].join('\r\n');
         var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'})); a.download='zion-convergence.ics'; document.body.appendChild(a); a.click(); a.remove();
       });
       nx.hidden=false;
@@ -101,3 +102,4 @@
 
   var y=document.getElementById('yr'); if(y) y.textContent=new Date().getFullYear();
 })();
+document.querySelectorAll('[data-until]').forEach(function(el){if(new Date()>new Date(el.getAttribute('data-until')))el.remove();});
