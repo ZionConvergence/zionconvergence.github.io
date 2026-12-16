@@ -43,7 +43,7 @@
       for(var d=1;d<=last;d++){
         var dow=new Date(Date.UTC(yy,mm,d)).getUTCDay();
         if(dow===5){fri++;
-          if(fri===2||fri===4) out.push({t:'Zion Convergence Prayer Meeting',s:wat(yy,mm,d,19,0),e:wat(yy,mm,d,20,30),u:'https://meet.google.com/htm-igbx-ngv',dsc:"Prophetic prayer and intercession in God's presence"});
+          if(fri===2||fri===4) out.push({t:'Zion Convergence Prayer Meeting',s:wat(yy,mm,d,19,0),e:wat(yy,mm,d,20,30),u:'https://meet.google.com/htm-igbx-ngv',dsc:"Prayer and intercession in God's presence"});
           if(fri===1||fri===3) out.push({t:'Faith and Bible Discussions',s:wat(yy,mm,d,20,0),e:wat(yy,mm,d,21,0),u:'https://meet.google.com/htm-igbx-ngv',dsc:'Open conversations on Scripture and the Christian life'});
         }
         if(yy===2026&&mm===11&&d===20) out.push({t:'The Tent of Righteousness (Yaba, Lagos)',s:wat(yy,mm,d,15,0),e:wat(yy,mm,d,18,0),u:'https://docs.google.com/forms/d/e/1FAIpQLSc99ZOrKsuzfYQ-UjupM0p-zciR6LMTo61ZMp5QalkLoUyLRw/viewform',dsc:'An afternoon of worship, testimonies and rejoicing. Register: bit.ly/tentofrighteousness',loc:'369 Borno Way, Alagomeji, Yaba, Lagos'});
